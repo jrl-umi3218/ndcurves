@@ -1,0 +1,35 @@
+Source: ndcurves
+Priority: optional
+Maintainer: Arnaud Tanguy <arn.tanguy+ppa@gmail.com>
+Standards-Version: 3.9.5
+Section: libs
+Homepage: http://github.com/jrl-umi3218/ndcurves
+Vcs-Git: git://github.com/jrl-umi3218/ndcurves -b debian
+Vcs-Browser: http://github.com/jrl-umi3218/ndcurves
+Build-Depends: debhelper (>= 9),
+ pkgconf,
+ cmake,
+ doxygen,
+ libboost-test-dev,
+ libboost-timer-dev,
+ libboost-system-dev,
+ libboost-filesystem-dev,
+ libboost-serialization-dev,
+ libeigen3-dev (>= 3.2)
+
+Package: libndcurves-dev
+Section: libdevel
+Architecture: any
+Depends: pkgconf,
+         libboost-system-dev,
+         libeigen3-dev (>= 3.2),
+         libspacevecalg-dev,
+         libtinyxml2-dev,
+         libyaml-cpp-dev,
+         ${misc:Depends}
+Description: ndcurves - development files
+ ndcurves provides a set of classes and functions to model the
+ dynamics of rigid body systems.
+ .
+ This package contains development files (headers and shared library
+ symbolic link).
